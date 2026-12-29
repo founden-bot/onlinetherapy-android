@@ -291,7 +291,7 @@ def care():
     tap("Your state")
     scroll_to("Vermont")
     tap("Vermont", wait=1)
-    find(re.compile("in Vermont"), 20)
+    find(re.compile("in Vermont"), 3)
     shot("care-offline")
     tap("Kind of care")
     tap("Medication", wait=1)

@@ -86,12 +86,15 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     fun chooseCare(id: String) { care = id; keep("care", id) }
     private fun keep(name: String, value: String) = choices.edit { putString(name, value) }
 
-    /** Reads the chosen state's list again; what is on the screen stays until the new one is there. */
+    /** The list this phone holds for the chosen state is there at once; the site's own takes its place when it arrives. */
     fun loadCare() {
         val wanted = state
         if (wanted.isEmpty()) return
         reading?.cancel()
-        reading = viewModelScope.launch { CareFeed.load(getApplication(), wanted)?.let { feed = it } }
+        reading = viewModelScope.launch {
+            if (feed?.state != wanted) CareFeed.held(getApplication(), wanted)?.let { feed = it }
+            CareFeed.fresh(getApplication(), wanted)?.let { feed = it }
+        }
     }
 
     internal fun show(list: CareFeed) { state = list.state; feed = list }

@@ -31,20 +31,22 @@ class CareFeed(
     val checkedDay: String get() = runCatching { DateTimeFormatter.ofPattern("MMMM d, yyyy", Locale.US).format(LocalDate.parse(checked)) }.getOrDefault(checked)
 
     companion object {
+        private fun kept(context: Context, state: String) = File(context.cacheDir, "care-$state.json")
+
         /**
-         * The state's list from the site; without a connection, the newer of the list read last on this phone and the one
-         * this version of the app came with. Every list says when its prices were checked.
+         * What this phone already holds: the newer of the list read last and the one this version of the app came with.
+         * Every list says when its prices were checked.
          */
-        suspend fun load(context: Context, state: String): CareFeed? = withContext(Dispatchers.IO) {
-            val kept = File(context.cacheDir, "care-$state.json")
-            val fresh = Site.read("/ios/care/$state.json")?.decodeToString()
-            fresh?.let(::parse)?.let { feed ->
-                runCatching { kept.writeText(fresh) }
-                return@withContext feed
-            }
-            val last = runCatching { kept.readText() }.getOrNull()?.let(::parse)
+        suspend fun held(context: Context, state: String): CareFeed? = withContext(Dispatchers.IO) {
+            val last = runCatching { kept(context, state).readText() }.getOrNull()?.let(::parse)
             val packed = runCatching { context.assets.open("care/$state.json").bufferedReader().readText() }.getOrNull()?.let(::parse)
             listOfNotNull(last, packed).maxByOrNull { it.checked }
+        }
+
+        /** The state's list as the site has it now, or nothing without a connection. */
+        suspend fun fresh(context: Context, state: String): CareFeed? = withContext(Dispatchers.IO) {
+            val text = Site.read("/ios/care/$state.json")?.decodeToString() ?: return@withContext null
+            parse(text)?.also { runCatching { kept(context, state).writeText(text) } }
         }
 
         fun parse(text: String): CareFeed? = runCatching { json.decodeFromString<CareFeed>(text) }.getOrNull()
