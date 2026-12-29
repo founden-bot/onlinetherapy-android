@@ -1,0 +1,76 @@
+# The app's checks on GitHub's machines (the public folder founden-bot/onlinetherapy-android; README.md says how it gets there).
+name: walk
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: "21" }
+      - uses: gradle/actions/setup-gradle@v6
+        with: { gradle-version: "9.9.4" }
+      - name: Tests, and the release build the phones walk through
+        working-directory: android
+        run: |
+          gradle --no-daemon testDebugUnitTest lintVitalRelease assembleRelease -Pwalk
+          cp app/build/outputs/apk/release/app-release.apk ../walk.apk
+          "$ANDROID_HOME"/build-tools/$(ls "$ANDROID_HOME"/build-tools | sort -V | tail -1)/aapt2 dump badging ../walk.apk | grep -E "package|sdkVersion|targetSdk|uses-permission|label=" | sort -u
+      - uses: actions/upload-artifact@v7
+        with: { name: apk, path: walk.apk }
+  phone:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: tests, parts: tests, look: "" }
+          - { name: crisis, parts: crisis trauma, look: "" }
+          - { name: spanish, parts: spanish about, look: "" }
+          - { name: care, parts: care, look: "" }
+          - { name: history, parts: history, look: "" }
+          - { name: dark, parts: look, look: dark }
+          - { name: large, parts: look, look: large }
+          - { name: oldest, parts: look, look: oldest, api: 26 }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: apk }
+      - name: Let the emulator use the machine's own virtualization
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        env: { LOOK: "${{ matrix.look }}", SERIAL: emulator-5554 }
+        with:
+          api-level: ${{ matrix.api || 36 }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash android/scripts/walk.sh ${{ matrix.parts }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "shots-${{ matrix.name }}", path: shots }
+  pictures:
+    needs: phone
+    if: always()
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { pattern: "shots-*", path: shots, merge-multiple: true }
+      - run: |
+          tar -czf shots.tgz shots
+          gh release create "walk-${GITHUB_RUN_NUMBER}" shots.tgz --title "Walk ${GITHUB_RUN_NUMBER}" --notes "Pictures of the app's screens and what each walk said."

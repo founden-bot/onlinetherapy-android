@@ -1,0 +1,1316 @@
+{
+ "featured": "phq-9-and-gad-7",
+ "sections": [
+  {
+   "title": "Depression and anxiety",
+   "slugs": [
+    "phq-9",
+    "gad-7",
+    "phq-2-and-gad-2",
+    "geriatric-depression-scale"
+   ]
+  },
+  {
+   "title": "ADHD and autism",
+   "slugs": [
+    "asrs-adhd",
+    "autism-test"
+   ]
+  },
+  {
+   "title": "Trauma",
+   "slugs": [
+    "pcl-5",
+    "pc-ptsd-5",
+    "ace-test"
+   ]
+  },
+  {
+   "title": "En español",
+   "slugs": [
+    "phq-9-gad-7-spanish",
+    "test-de-tdah-en-adultos"
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "slug": "phq-9-and-gad-7",
+   "label": "PHQ-9 and GAD-7 together",
+   "blurb": "Depression and anxiety in one go: 16 questions, both scores.",
+   "instruments": [
+    "phq-9",
+    "gad-7"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "PHQ and GAD-7 instruction manual (Spitzer, Williams, Kroenke)",
+    "US Preventive Services Task Force, depression screening in adults",
+    "Spitzer and colleagues, Archives of Internal Medicine 2006"
+   ],
+   "page": "/mental-health-tests/phq-9-and-gad-7"
+  },
+  {
+   "slug": "phq-9",
+   "label": "PHQ-9 depression test",
+   "blurb": "9 questions on the last 2 weeks. The standard short questionnaire for depression.",
+   "instruments": [
+    "phq-9"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "PHQ and GAD-7 instruction manual (Spitzer, Williams, Kroenke)",
+    "US Preventive Services Task Force, depression screening in adults"
+   ],
+   "page": "/mental-health-tests/phq-9"
+  },
+  {
+   "slug": "gad-7",
+   "label": "GAD-7 anxiety test",
+   "blurb": "7 questions on the last 2 weeks. The standard short questionnaire for anxiety.",
+   "instruments": [
+    "gad-7"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "PHQ and GAD-7 instruction manual (Spitzer, Williams, Kroenke)",
+    "Spitzer and colleagues, Archives of Internal Medicine 2006",
+    "University of Washington, GAD-7"
+   ],
+   "page": "/mental-health-tests/gad-7"
+  },
+  {
+   "slug": "phq-2-and-gad-2",
+   "label": "PHQ-2 and GAD-2 quick check",
+   "blurb": "4 questions, about a minute. Tells you whether a longer test is worth taking.",
+   "instruments": [
+    "phq-2",
+    "gad-2"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "PHQ and GAD-7 instruction manual (Spitzer, Williams, Kroenke)",
+    "US Preventive Services Task Force, depression screening in adults"
+   ],
+   "page": "/mental-health-tests/phq-2-and-gad-2"
+  },
+  {
+   "slug": "geriatric-depression-scale",
+   "label": "Geriatric Depression Scale",
+   "blurb": "15 yes or no questions, made for older adults.",
+   "instruments": [
+    "gds-15"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "Stanford University, Geriatric Depression Scale",
+    "Stanford University, short form scoring",
+    "International Journal of Geriatric Psychiatry 2016, review of brief versions"
+   ],
+   "page": "/mental-health-tests/geriatric-depression-scale"
+  },
+  {
+   "slug": "asrs-adhd",
+   "label": "ADHD test for adults (ASRS)",
+   "blurb": "6 questions on the past 6 months. The World Health Organization's adult ADHD screener.",
+   "instruments": [
+    "asrs"
+   ],
+   "care": "adhd",
+   "careLabel": "See who can evaluate you",
+   "sources": [
+    "Harvard Medical School, ASRS v1.1",
+    "Kessler and colleagues, Psychological Medicine 2005"
+   ],
+   "page": "/mental-health-tests/asrs-adhd"
+  },
+  {
+   "slug": "autism-test",
+   "label": "Autism test for adults (RAADS-14)",
+   "blurb": "14 statements about now and when you were young. For adults who wonder whether they are autistic.",
+   "instruments": [
+    "raads-14"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists for autistic adults",
+   "sources": [
+    "Eriksson and colleagues, Molecular Autism 2013",
+    "Kember and Williams, European Journal of Psychological Assessment 2020"
+   ],
+   "page": "/mental-health-tests/autism-test",
+   "carePage": "/mental-health-tests/autism-test#intake-self-check-autism-test"
+  },
+  {
+   "slug": "pcl-5",
+   "label": "PCL-5 PTSD checklist",
+   "blurb": "20 questions on the past month. The VA's full checklist of PTSD symptoms.",
+   "instruments": [
+    "pcl-5"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "VA National Center for PTSD, PCL-5"
+   ],
+   "page": "/mental-health-tests/pcl-5"
+  },
+  {
+   "slug": "pc-ptsd-5",
+   "label": "PC-PTSD-5 short PTSD test",
+   "blurb": "5 yes or no questions. The VA's quick screen for PTSD.",
+   "instruments": [
+    "pc-ptsd-5"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "VA National Center for PTSD, PC-PTSD-5"
+   ],
+   "page": "/mental-health-tests/pc-ptsd-5"
+  },
+  {
+   "slug": "ace-test",
+   "label": "ACE childhood experiences test",
+   "blurb": "10 yes or no questions on hard things at home before age 18.",
+   "instruments": [
+    "ace"
+   ],
+   "care": "anxiety",
+   "careLabel": "See therapists you can start with",
+   "sources": [
+    "Finding Your ACE Score (092406RA4CR), as published by the National Council of Juvenile and Family Court Judges",
+    "CDC, the CDC-Kaiser ACE Study and its questionnaires",
+    "CDC, about adverse childhood experiences",
+    "CDC, Morbidity and Mortality Weekly Report, June 2023"
+   ],
+   "page": "/mental-health-tests/ace-test"
+  },
+  {
+   "slug": "phq-9-gad-7-spanish",
+   "label": "PHQ-9 y GAD-7 en español",
+   "blurb": "Las versiones oficiales en español para Estados Unidos.",
+   "instruments": [
+    "phq-9-es",
+    "gad-7-es"
+   ],
+   "care": "anxiety",
+   "careLabel": "Ver terapia en español",
+   "sources": [
+    "PHQ-9, Spanish for the USA",
+    "GAD-7, Spanish for the USA",
+    "PHQ and GAD-7 instruction manual (Spitzer, Williams, Kroenke)"
+   ],
+   "page": "/mental-health-tests/phq-9-gad-7-spanish",
+   "carePage": "/es/test-de-depresion#terapeutas"
+  },
+  {
+   "slug": "test-de-tdah-en-adultos",
+   "label": "Test de TDAH en adultos (ASRS)",
+   "blurb": "6 preguntas sobre los últimos 6 meses, de la Organización Mundial de la Salud.",
+   "instruments": [
+    "asrs-es"
+   ],
+   "care": "adhd",
+   "careLabel": "Ver quién puede evaluarle",
+   "sources": [
+    "Harvard Medical School, ASRS v1.1",
+    "Kessler y colegas, Psychological Medicine 2005"
+   ],
+   "page": "/es/test-de-tdah-en-adultos",
+   "carePage": "/es/test-de-tdah-en-adultos#terapeutas"
+  }
+ ],
+ "instruments": {
+  "phq-9": {
+   "key": "phq-9",
+   "name": "PHQ-9",
+   "fullName": "Patient Health Questionnaire-9",
+   "measures": "depression symptoms",
+   "period": "the last 2 weeks",
+   "stem": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+   "options": [
+    {
+     "label": "Not at all",
+     "value": 0
+    },
+    {
+     "label": "Several days",
+     "value": 1
+    },
+    {
+     "label": "More than half the days",
+     "value": 2
+    },
+    {
+     "label": "Nearly every day",
+     "value": 3
+    }
+   ],
+   "items": [
+    {
+     "text": "Little interest or pleasure in doing things"
+    },
+    {
+     "text": "Feeling down, depressed, or hopeless"
+    },
+    {
+     "text": "Trouble falling or staying asleep, or sleeping too much"
+    },
+    {
+     "text": "Feeling tired or having little energy"
+    },
+    {
+     "text": "Poor appetite or overeating"
+    },
+    {
+     "text": "Feeling bad about yourself, or that you are a failure or have let yourself or your family down"
+    },
+    {
+     "text": "Trouble concentrating on things, such as reading the newspaper or watching television"
+    },
+    {
+     "text": "Moving or speaking so slowly that other people could have noticed? Or the opposite, being so fidgety or restless that you have been moving around a lot more than usual"
+    },
+    {
+     "text": "Thoughts that you would be better off dead or of hurting yourself in some way"
+    }
+   ],
+   "impact": {
+    "question": "If you checked off any problems, how difficult have these problems made it for you to do your work, take care of things at home, or get along with other people?",
+    "options": [
+     "Not difficult at all",
+     "Somewhat difficult",
+     "Very difficult",
+     "Extremely difficult"
+    ]
+   },
+   "max": 27,
+   "cut": 10,
+   "safetyItem": 8,
+   "bands": [
+    {
+     "min": 0,
+     "max": 4,
+     "label": "None to minimal",
+     "meaning": "You reported few or no signs of depression in the last 2 weeks. If something still feels wrong, that is reason enough to talk to someone, whatever the score.",
+     "clinician": "None."
+    },
+    {
+     "min": 5,
+     "max": 9,
+     "label": "Mild",
+     "meaning": "You reported some signs of depression. The test covers 2 weeks at a time, so taking it again in 2 weeks shows whether things are getting better or worse.",
+     "clinician": "Watchful waiting; repeat PHQ-9 at follow-up."
+    },
+    {
+     "min": 10,
+     "max": 14,
+     "label": "Moderate",
+     "meaning": "A score of 10 or more is where the test's authors advise a closer look. Show it to a doctor or therapist, who can work out what is behind it. Talk therapy is one of the usual treatments at this level.",
+     "clinician": "Treatment plan, considering counseling, follow-up and/or pharmacotherapy."
+    },
+    {
+     "min": 15,
+     "max": 19,
+     "label": "Moderately severe",
+     "meaning": "This is a high score. At this level the manual advises active treatment: medication, talk therapy or both. Book a visit with a doctor, therapist or psychiatrist soon and take this result with you.",
+     "clinician": "Active treatment with pharmacotherapy and/or psychotherapy."
+    },
+    {
+     "min": 20,
+     "max": 27,
+     "label": "Severe",
+     "meaning": "This is a very high score, and depression this strong is treatable. Contact a doctor or mental health professional as soon as you can, today if possible, and take this result with you.",
+     "clinician": "Immediate initiation of pharmacotherapy and, if severe impairment or poor response to therapy, expedited referral to a mental health specialist for psychotherapy and/or collaborative management."
+    }
+   ],
+   "notice": "Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.",
+   "totalLabel": "PHQ-9 total score"
+  },
+  "gad-7": {
+   "key": "gad-7",
+   "name": "GAD-7",
+   "fullName": "Generalized Anxiety Disorder-7",
+   "measures": "anxiety symptoms",
+   "period": "the last 2 weeks",
+   "stem": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+   "options": [
+    {
+     "label": "Not at all",
+     "value": 0
+    },
+    {
+     "label": "Several days",
+     "value": 1
+    },
+    {
+     "label": "More than half the days",
+     "value": 2
+    },
+    {
+     "label": "Nearly every day",
+     "value": 3
+    }
+   ],
+   "items": [
+    {
+     "text": "Feeling nervous, anxious or on edge"
+    },
+    {
+     "text": "Not being able to stop or control worrying"
+    },
+    {
+     "text": "Worrying too much about different things"
+    },
+    {
+     "text": "Trouble relaxing"
+    },
+    {
+     "text": "Being so restless that it is hard to sit still"
+    },
+    {
+     "text": "Becoming easily annoyed or irritable"
+    },
+    {
+     "text": "Feeling afraid as if something awful might happen"
+    }
+   ],
+   "impact": {
+    "question": "If you checked off any problems, how difficult have these problems made it for you to do your work, take care of things at home, or get along with other people?",
+    "options": [
+     "Not difficult at all",
+     "Somewhat difficult",
+     "Very difficult",
+     "Extremely difficult"
+    ]
+   },
+   "max": 21,
+   "cut": 10,
+   "bands": [
+    {
+     "min": 0,
+     "max": 4,
+     "label": "Minimal",
+     "meaning": "You reported few or no signs of anxiety in the last 2 weeks. If worry still gets in your way, that is reason enough to talk to someone, whatever the score."
+    },
+    {
+     "min": 5,
+     "max": 9,
+     "label": "Mild",
+     "meaning": "You reported some signs of anxiety. The test covers 2 weeks at a time, so taking it again in 2 weeks shows whether it is easing or growing."
+    },
+    {
+     "min": 10,
+     "max": 14,
+     "label": "Moderate",
+     "meaning": "A score of 10 or more is where a closer look by a doctor or therapist is advised. They can tell which kind of anxiety it is, and whether something else is behind it.",
+     "clinician": "Further evaluation is recommended from a score of 10."
+    },
+    {
+     "min": 15,
+     "max": 21,
+     "label": "Severe",
+     "meaning": "This is a high score, and anxiety this strong is treatable. Book a visit with a doctor, therapist or psychiatrist soon and take this result with you.",
+     "clinician": "Further evaluation is recommended from a score of 10."
+    }
+   ],
+   "notice": "Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.",
+   "totalLabel": "GAD-7 total score"
+  },
+  "phq-2": {
+   "key": "phq-2",
+   "name": "PHQ-2",
+   "fullName": "Patient Health Questionnaire-2",
+   "measures": "depression symptoms",
+   "period": "the last 2 weeks",
+   "stem": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+   "options": [
+    {
+     "label": "Not at all",
+     "value": 0
+    },
+    {
+     "label": "Several days",
+     "value": 1
+    },
+    {
+     "label": "More than half the days",
+     "value": 2
+    },
+    {
+     "label": "Nearly every day",
+     "value": 3
+    }
+   ],
+   "items": [
+    {
+     "text": "Little interest or pleasure in doing things"
+    },
+    {
+     "text": "Feeling down, depressed, or hopeless"
+    }
+   ],
+   "max": 6,
+   "cut": 3,
+   "bands": [
+    {
+     "min": 0,
+     "max": 2,
+     "label": "Below the cut-off",
+     "meaning": "Your two depression answers are below the point where the longer test is advised."
+    },
+    {
+     "min": 3,
+     "max": 6,
+     "label": "At or above the cut-off",
+     "meaning": "Your two depression answers reach the point where the full PHQ-9 is worth taking. It adds seven questions."
+    }
+   ],
+   "notice": "Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.",
+   "totalLabel": "PHQ-2 score (depression)"
+  },
+  "gad-2": {
+   "key": "gad-2",
+   "name": "GAD-2",
+   "fullName": "Generalized Anxiety Disorder-2",
+   "measures": "anxiety symptoms",
+   "period": "the last 2 weeks",
+   "stem": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+   "options": [
+    {
+     "label": "Not at all",
+     "value": 0
+    },
+    {
+     "label": "Several days",
+     "value": 1
+    },
+    {
+     "label": "More than half the days",
+     "value": 2
+    },
+    {
+     "label": "Nearly every day",
+     "value": 3
+    }
+   ],
+   "items": [
+    {
+     "text": "Feeling nervous, anxious or on edge"
+    },
+    {
+     "text": "Not being able to stop or control worrying"
+    }
+   ],
+   "max": 6,
+   "cut": 3,
+   "bands": [
+    {
+     "min": 0,
+     "max": 2,
+     "label": "Below the cut-off",
+     "meaning": "Your two anxiety answers are below the point where the longer test is advised."
+    },
+    {
+     "min": 3,
+     "max": 6,
+     "label": "At or above the cut-off",
+     "meaning": "Your two anxiety answers reach the point where the full GAD-7 is worth taking. It adds five questions."
+    }
+   ],
+   "notice": "Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.",
+   "totalLabel": "GAD-2 score (anxiety)"
+  },
+  "pcl-5": {
+   "key": "pcl-5",
+   "name": "PCL-5",
+   "fullName": "PTSD Checklist for DSM-5",
+   "measures": "PTSD symptoms",
+   "period": "the past month",
+   "intro": "Below is a list of problems that people sometimes have in response to a very stressful experience. Keeping your worst event in mind, please read each problem carefully and then select one of the numbers to the right to indicate how much you have been bothered by that problem in the past month.",
+   "introOnScreen": "Below is a list of problems that people sometimes have in response to a very stressful experience. Keeping your worst event in mind, please read each problem carefully and then select the answer that shows how much you have been bothered by that problem in the past month.",
+   "stem": "In the past month, how much were you bothered by:",
+   "options": [
+    {
+     "label": "Not at all",
+     "value": 0
+    },
+    {
+     "label": "A little bit",
+     "value": 1
+    },
+    {
+     "label": "Moderately",
+     "value": 2
+    },
+    {
+     "label": "Quite a bit",
+     "value": 3
+    },
+    {
+     "label": "Extremely",
+     "value": 4
+    }
+   ],
+   "items": [
+    {
+     "text": "Repeated, disturbing, and unwanted memories of the stressful experience?"
+    },
+    {
+     "text": "Repeated, disturbing dreams of the stressful experience?"
+    },
+    {
+     "text": "Suddenly feeling or acting as if the stressful experience were actually happening again (as if you were actually back there reliving it)?"
+    },
+    {
+     "text": "Feeling very upset when something reminded you of the stressful experience?"
+    },
+    {
+     "text": "Having strong physical reactions when something reminded you of the stressful experience (for example, heart pounding, trouble breathing, sweating)?"
+    },
+    {
+     "text": "Avoiding memories, thoughts, or feelings related to the stressful experience?"
+    },
+    {
+     "text": "Avoiding external reminders of the stressful experience (for example, people, places, conversations, activities, objects, or situations)?"
+    },
+    {
+     "text": "Trouble remembering important parts of the stressful experience?"
+    },
+    {
+     "text": "Having strong negative beliefs about yourself, other people, or the world (for example, having thoughts such as: I am bad, there is something seriously wrong with me, no one can be trusted, the world is completely dangerous)?"
+    },
+    {
+     "text": "Blaming yourself or someone else for the stressful experience or what happened after it?"
+    },
+    {
+     "text": "Having strong negative feelings such as fear, horror, anger, guilt, or shame?"
+    },
+    {
+     "text": "Loss of interest in activities that you used to enjoy?"
+    },
+    {
+     "text": "Feeling distant or cut off from other people?"
+    },
+    {
+     "text": "Trouble experiencing positive feelings (for example, being unable to feel happiness or have loving feelings for people close to you)?"
+    },
+    {
+     "text": "Irritable behavior, angry outbursts, or acting aggressively?"
+    },
+    {
+     "text": "Taking too many risks or doing things that could cause you harm?"
+    },
+    {
+     "text": "Being “superalert” or watchful or on guard?"
+    },
+    {
+     "text": "Feeling jumpy or easily startled?"
+    },
+    {
+     "text": "Having difficulty concentrating?"
+    },
+    {
+     "text": "Trouble falling or staying asleep?"
+    }
+   ],
+   "max": 80,
+   "cut": 31,
+   "bands": [
+    {
+     "min": 0,
+     "max": 30,
+     "label": "Below the usual cut-off",
+     "meaning": "Your score is below the 31 to 33 range that points to probable PTSD. If the event still affects your days or your sleep, a trauma therapist can help at any score."
+    },
+    {
+     "min": 31,
+     "max": 80,
+     "label": "In the range of probable PTSD",
+     "meaning": "A score of 31 to 33 or more points to probable PTSD. Only a clinician can say whether it is, so take this result to a doctor or trauma therapist. PTSD has treatments that work."
+    }
+   ],
+   "notice": "Weathers, F. W., Litz, B. T., Keane, T. M., Palmieri, P. A., Marx, B. P., & Schnurr, P. P. (2013). The PTSD Checklist for DSM-5 (PCL-5), Standard [Measurement instrument]. National Center for PTSD, www.ptsd.va.gov. In the public domain; intended for use by qualified health professionals and researchers.",
+   "totalLabel": "PCL-5 total score"
+  },
+  "pc-ptsd-5": {
+   "key": "pc-ptsd-5",
+   "name": "PC-PTSD-5",
+   "fullName": "Primary Care PTSD Screen for DSM-5",
+   "measures": "signs of PTSD",
+   "period": "the past month",
+   "gate": {
+    "intro": "Sometimes things happen to people that are unusually or especially frightening, horrible, or traumatic. For example:",
+    "examples": [
+     "a serious accident or fire",
+     "a physical or sexual assault or abuse",
+     "an earthquake or flood",
+     "a war",
+     "seeing someone be killed or seriously injured",
+     "having a loved one die through homicide or suicide"
+    ],
+    "question": "Have you ever experienced this kind of event?"
+   },
+   "stem": "In the past month, have you:",
+   "options": [
+    {
+     "label": "Yes",
+     "value": 1
+    },
+    {
+     "label": "No",
+     "value": 0
+    }
+   ],
+   "items": [
+    {
+     "text": "had nightmares about the event(s) or thought about the event(s) when you did not want to?"
+    },
+    {
+     "text": "tried hard not to think about the event(s) or went out of your way to avoid situations that reminded you of the event(s)?"
+    },
+    {
+     "text": "been constantly on guard, watchful, or easily startled?"
+    },
+    {
+     "text": "felt numb or detached from people, activities, or your surroundings?"
+    },
+    {
+     "text": "felt guilty or unable to stop blaming yourself or others for the event(s) or any problems the event(s) may have caused?"
+    }
+   ],
+   "max": 5,
+   "cut": 4,
+   "bands": [
+    {
+     "min": 0,
+     "max": 2,
+     "label": "Below the cut-off",
+     "meaning": "Your answers are below the point where a closer look is advised. If the event still affects your days or your sleep, a trauma therapist can help at any score."
+    },
+    {
+     "min": 3,
+     "max": 3,
+     "label": "Just below the cut-off",
+     "meaning": "The usual cut-off is 4. For women it missed many people who did have PTSD, so the VA says a lower one may be used. A score of 3 is worth raising with a doctor or therapist."
+    },
+    {
+     "min": 4,
+     "max": 5,
+     "label": "Positive screen",
+     "meaning": "A score of 4 or 5 is a positive screen: it says a closer look is needed, not that you have PTSD. The longer PCL-5 and a visit with a doctor or trauma therapist are the next steps."
+    }
+   ],
+   "notice": "Prins, A., Bovin, M. J., Kimerling, R., Kaloupek, D. G., Marx, B. P., Pless Kaiser, A., & Schnurr, P. P. (2015). Primary Care PTSD Screen for DSM-5 (PC-PTSD-5) [Measurement instrument]. National Center for PTSD, www.ptsd.va.gov. In the public domain; intended for use by qualified health professionals and researchers.",
+   "totalLabel": "PC-PTSD-5 score (number of yes answers)"
+  },
+  "asrs": {
+   "key": "asrs",
+   "name": "ASRS v1.1",
+   "fullName": "Adult ADHD Self-Report Scale (ASRS-V1.1) Screener",
+   "measures": "signs of adult ADHD",
+   "period": "the past 6 months",
+   "intro": "This Adult Self-Report Scale-V1.1 (ASRS-V1.1) Screener is intended for people aged 18 years or older.",
+   "stem": "Check the box that best describes how you have felt and conducted yourself over the past 6 months. Please give the completed questionnaire to your healthcare professional during your next appointment to discuss the results.",
+   "options": [
+    {
+     "label": "Never",
+     "value": 0
+    },
+    {
+     "label": "Rarely",
+     "value": 1
+    },
+    {
+     "label": "Sometimes",
+     "value": 2
+    },
+    {
+     "label": "Often",
+     "value": 3
+    },
+    {
+     "label": "Very Often",
+     "value": 4
+    }
+   ],
+   "items": [
+    {
+     "text": "How often do you have trouble wrapping up the final details of a project, once the challenging parts have been done?",
+     "shadedFrom": 2
+    },
+    {
+     "text": "How often do you have difficulty getting things in order when you have to do a task that requires organization?",
+     "shadedFrom": 2
+    },
+    {
+     "text": "How often do you have problems remembering appointments or obligations?",
+     "shadedFrom": 2
+    },
+    {
+     "text": "When you have a task that requires a lot of thought, how often do you avoid or delay getting started?",
+     "shadedFrom": 3
+    },
+    {
+     "text": "How often do you fidget or squirm with your hands or feet when you have to sit down for a long time?",
+     "shadedFrom": 3
+    },
+    {
+     "text": "How often do you feel overly active and compelled to do things, like you were driven by a motor?",
+     "shadedFrom": 3
+    }
+   ],
+   "max": 6,
+   "cut": 4,
+   "bands": [
+    {
+     "min": 0,
+     "max": 3,
+     "label": "Fewer than 4 in the shaded area",
+     "meaning": "Fewer than 4 of your answers fall in the darkly shaded area. If you have concerns about ADHD, discuss them with a doctor whatever the result."
+    },
+    {
+     "min": 4,
+     "max": 6,
+     "label": "4 or more in the shaded area",
+     "meaning": "Your symptoms may be consistent with adult ADHD. It may help to talk with a healthcare provider about an evaluation, since only a clinical evaluation can diagnose it."
+    }
+   ],
+   "notice": "ASRS-V1.1 Screener COPYRIGHT © 2003 World Health Organization (WHO). Reprinted with permission of WHO. All rights reserved. Copyright © New York University and Ronald C. Kessler, PhD. All rights reserved. Kessler, R.C., Adler, L., Ames, M., et al. (2005). The World Health Organization Adult ADHD Self-Report Scale (ASRS). Psychological Medicine, 35(2), 245-256.",
+   "totalLabel": "Checkmarks in the darkly shaded area"
+  },
+  "raads-14": {
+   "key": "raads-14",
+   "name": "RAADS-14",
+   "fullName": "RAADS-14 Screen",
+   "measures": "autistic traits in adults",
+   "period": "now and when you were young",
+   "intro": "Please choose one of the following alternatives. This is true or describes me now and when I was young. This was true or describes me only now (refers to skills acquired). This was true only when I was young (16 years or younger). This was never true and never described me. Please answer the questions according to what is true for you. Check only one column per statement!",
+   "introOnScreen": "Please answer according to what is true for you. \"True only now\" refers to skills acquired. \"When I was younger than 16\" means 16 years or younger.",
+   "stem": "Some life experiences and personality characteristics that may apply to you",
+   "options": [
+    {
+     "label": "True now and when I was young",
+     "value": 3
+    },
+    {
+     "label": "True only now",
+     "value": 2
+    },
+    {
+     "label": "True only when I was younger than 16",
+     "value": 1
+    },
+    {
+     "label": "Never true",
+     "value": 0
+    }
+   ],
+   "items": [
+    {
+     "text": "It is difficult for me to understand how other people are feeling when we are talking"
+    },
+    {
+     "text": "Some ordinary textures that do not bother others feel very offensive when they touch my skin"
+    },
+    {
+     "text": "It is very difficult for me to work and function in groups"
+    },
+    {
+     "text": "It is difficult to figure out what other people expect of me"
+    },
+    {
+     "text": "I often don't know how to act in social situations"
+    },
+    {
+     "text": "I can chat and make small talk with people",
+     "reversedFrom": 3
+    },
+    {
+     "text": "When I feel overwhelmed by my senses, I have to isolate myself to shut them down"
+    },
+    {
+     "text": "How to make friends and socialize is a mystery to me"
+    },
+    {
+     "text": "When talking to someone, I have a hard time telling when it is my turn to talk or to listen"
+    },
+    {
+     "text": "Sometimes I have to cover my ears to block out painful noises (like vacuum cleaners or people talking too much or too loudly)"
+    },
+    {
+     "text": "It can be very hard to read someone's face, hand, and body movements when we are talking"
+    },
+    {
+     "text": "I focus on details rather than the overall idea"
+    },
+    {
+     "text": "I take things too literally, so I often miss what people are trying to say"
+    },
+    {
+     "text": "I get extremely upset when the way I like to do things is suddenly changed"
+    }
+   ],
+   "max": 42,
+   "cut": 14,
+   "bands": [
+    {
+     "min": 0,
+     "max": 13,
+     "label": "Below the cut-off",
+     "meaning": "Few autistic adults score this low. If these things have been true all your life and make it harder, you can still ask for an evaluation."
+    },
+    {
+     "min": 14,
+     "max": 42,
+     "label": "At or above the cut-off",
+     "meaning": "From 14 up, the authors suggest a closer look. Many people with ADHD, anxiety or another condition score this high too, so it does not mean you are autistic. An evaluation can tell."
+    }
+   ],
+   "notice": "RAADS-14 Screen, an abridged version of the Ritvo Autism and Asperger Diagnostic Scale-Revised (RAADS-R). Eriksson JM, Andersen LMJ, Bejerot S. RAADS-14 Screen: validity of a screening tool for autism spectrum disorder in an adult psychiatric population. Molecular Autism 2013; 4:49. Creative Commons Attribution License 2.0 (creativecommons.org/licenses/by/2.0). Layout changed, questions unchanged.",
+   "totalLabel": "Total score"
+  },
+  "gds-15": {
+   "key": "gds-15",
+   "name": "GDS-15",
+   "fullName": "Geriatric Depression Scale, short form",
+   "measures": "depression symptoms in older adults",
+   "period": "the past week",
+   "stem": "Choose the best answer for how you have felt over the past week:",
+   "options": [
+    {
+     "label": "Yes",
+     "value": 1
+    },
+    {
+     "label": "No",
+     "value": 0
+    }
+   ],
+   "items": [
+    {
+     "text": "Are you basically satisfied with your life?",
+     "pointFor": "no"
+    },
+    {
+     "text": "Have you dropped many of your activities and interests?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you feel that your life is empty?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you often get bored?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Are you in good spirits most of the time?",
+     "pointFor": "no"
+    },
+    {
+     "text": "Are you afraid that something bad is going to happen to you?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you feel happy most of the time?",
+     "pointFor": "no"
+    },
+    {
+     "text": "Do you often feel helpless?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you prefer to stay at home, rather than going out and doing new things?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you feel you have more problems with memory than most?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you think it is wonderful to be alive now?",
+     "pointFor": "no"
+    },
+    {
+     "text": "Do you feel pretty worthless the way you are now?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you feel full of energy?",
+     "pointFor": "no"
+    },
+    {
+     "text": "Do you feel that your situation is hopeless?",
+     "pointFor": "yes"
+    },
+    {
+     "text": "Do you think that most people are better off than you are?",
+     "pointFor": "yes"
+    }
+   ],
+   "max": 15,
+   "cut": 6,
+   "bands": [
+    {
+     "min": 0,
+     "max": 5,
+     "label": "Not suggestive of depression",
+     "meaning": "The score does not point to depression. If low mood, sleep or energy has changed, a doctor's visit is still worth it."
+    },
+    {
+     "min": 6,
+     "max": 10,
+     "label": "Suggests depression",
+     "meaning": "A score above 5 suggests depression and calls for a follow-up interview. Take this result to a doctor: some illnesses and medicines can cause the same signs."
+    },
+    {
+     "min": 11,
+     "max": 15,
+     "label": "Almost always depression",
+     "meaning": "The scale's authors write that scores above 10 are almost always depression. It is treatable at any age. See a doctor soon and take this result along."
+    }
+   ],
+   "notice": "Geriatric Depression Scale, short form (Yesavage, Sheikh and colleagues, Stanford University). The scale is in the public domain, partly the result of federal support.",
+   "totalLabel": "GDS-15 total score"
+  },
+  "ace": {
+   "key": "ace",
+   "name": "ACE",
+   "fullName": "Adverse Childhood Experiences questionnaire",
+   "measures": "hard experiences before age 18",
+   "period": "the first 18 years of life",
+   "introOnScreen": "These questions ask about abuse, neglect and other hard things at home. You can stop at any point.",
+   "stem": "While you were growing up, during your first 18 years of life:",
+   "options": [
+    {
+     "label": "Yes",
+     "value": 1
+    },
+    {
+     "label": "No",
+     "value": 0
+    }
+   ],
+   "items": [
+    {
+     "text": "Did a parent or other adult in the household often or very often…\nSwear at you, insult you, put you down, or humiliate you?\nor\nAct in a way that made you afraid that you might be physically hurt?"
+    },
+    {
+     "text": "Did a parent or other adult in the household often or very often…\nPush, grab, slap, or throw something at you?\nor\nEver hit you so hard that you had marks or were injured?"
+    },
+    {
+     "text": "Did an adult or person at least 5 years older than you ever…\nTouch or fondle you or have you touch their body in a sexual way?\nor\nAttempt or actually have oral, anal, or vaginal intercourse with you?"
+    },
+    {
+     "text": "Did you often or very often feel that…\nNo one in your family loved you or thought you were important or special?\nor\nYour family didn't look out for each other, feel close to each other, or support each other?"
+    },
+    {
+     "text": "Did you often or very often feel that…\nYou didn't have enough to eat, had to wear dirty clothes, and had no one to protect you?\nor\nYour parents were too drunk or high to take care of you or take you to the doctor if you needed it?"
+    },
+    {
+     "text": "Were your parents ever separated or divorced?"
+    },
+    {
+     "text": "Was your mother or stepmother:\nOften or very often pushed, grabbed, slapped, or had something thrown at her?\nor\nSometimes, often, or very often kicked, bitten, hit with a fist, or hit with something hard?\nor\nEver repeatedly hit at least a few minutes or threatened with a gun or knife?"
+    },
+    {
+     "text": "Did you live with anyone who was a problem drinker or alcoholic or who used street drugs?"
+    },
+    {
+     "text": "Was a household member depressed or mentally ill, or did a household member attempt suicide?"
+    },
+    {
+     "text": "Did a household member go to prison?"
+    }
+   ],
+   "max": 10,
+   "cut": 4,
+   "bands": [
+    {
+     "min": 0,
+     "max": 0,
+     "label": "None of these",
+     "meaning": "You said yes to none of the ten. The list leaves out other hard experiences, such as homelessness or violence in the community, so a 0 does not mean your childhood was easy."
+    },
+    {
+     "min": 1,
+     "max": 3,
+     "label": "A few of these",
+     "meaning": "Close to half of US adults (47%) count 1 to 3. The number says what happened around you. It does not say how it affected you, and people with the same number can be doing very differently."
+    },
+    {
+     "min": 4,
+     "max": 10,
+     "label": "Four or more of these",
+     "meaning": "About 1 in 6 US adults count 4 or more. As a group they have depression and other health problems more often. That is an average, not a prediction about you. If any of it still weighs on you, a trauma therapist can help."
+    }
+   ],
+   "notice": "Questions from the Adverse Childhood Experiences (ACE) Study of the CDC and Kaiser Permanente, in the 10-question \"Finding Your ACE Score\" version (092406RA4CR). The CDC states that the ACE Study questionnaires are not copyrighted and that there are no fees for their use.",
+   "totalLabel": "ACE score (number of yes answers)"
+  },
+  "phq-9-es": {
+   "key": "phq-9-es",
+   "lang": "es",
+   "name": "PHQ-9",
+   "fullName": "Cuestionario sobre la salud del paciente-9",
+   "measures": "síntomas de depresión",
+   "period": "las últimas 2 semanas",
+   "stem": "Durante las últimas 2 semanas, ¿qué tan seguido ha tenido molestias debido a los siguientes problemas?",
+   "options": [
+    {
+     "label": "Ningún día",
+     "value": 0
+    },
+    {
+     "label": "Varios días",
+     "value": 1
+    },
+    {
+     "label": "Más de la mitad de los días",
+     "value": 2
+    },
+    {
+     "label": "Casi todos los días",
+     "value": 3
+    }
+   ],
+   "items": [
+    {
+     "text": "Poco interés o placer en hacer cosas"
+    },
+    {
+     "text": "Se ha sentido decaído(a), deprimido(a) o sin esperanzas"
+    },
+    {
+     "text": "Ha tenido dificultad para quedarse o permanecer dormido(a), o ha dormido demasiado"
+    },
+    {
+     "text": "Se ha sentido cansado(a) o con poca energía"
+    },
+    {
+     "text": "Sin apetito o ha comido en exceso"
+    },
+    {
+     "text": "Se ha sentido mal con usted mismo(a) – o que es un fracaso o que ha quedado mal con usted mismo(a) o con su familia"
+    },
+    {
+     "text": "Ha tenido dificultad para concentrarse en ciertas actividades, tales como leer el periódico o ver la televisión"
+    },
+    {
+     "text": "¿Se ha movido o hablado tan lento que otras personas podrían haberlo notado? o lo contrario – muy inquieto(a) o agitado(a) que ha estado moviéndose mucho más de lo normal"
+    },
+    {
+     "text": "Pensamientos de que estaría mejor muerto(a) o de lastimarse de alguna manera"
+    }
+   ],
+   "impact": {
+    "question": "Si marcó cualquiera de los problemas, ¿qué tanta dificultad le han dado estos problemas para hacer su trabajo, encargarse de las tareas del hogar, o llevarse bien con otras personas?",
+    "options": [
+     "No ha sido difícil",
+     "Un poco difícil",
+     "Muy difícil",
+     "Extremadamente difícil"
+    ]
+   },
+   "max": 27,
+   "cut": 10,
+   "safetyItem": 8,
+   "bands": [
+    {
+     "min": 0,
+     "max": 4,
+     "label": "Ninguna o mínima",
+     "meaning": "Usted señaló pocos o ningún síntoma de depresión en las últimas 2 semanas. Si aun así algo no anda bien, vale la pena hablar con alguien, sea cual sea el puntaje."
+    },
+    {
+     "min": 5,
+     "max": 9,
+     "label": "Leve",
+     "meaning": "Usted señaló algunos síntomas de depresión. El cuestionario cubre 2 semanas, así que repetirlo en 2 semanas muestra si las cosas mejoran o empeoran."
+    },
+    {
+     "min": 10,
+     "max": 14,
+     "label": "Moderada",
+     "meaning": "Desde 10 puntos, los autores del cuestionario aconsejan una evaluación más completa. Muestre este resultado a un médico o terapeuta. La terapia es uno de los tratamientos habituales en este nivel."
+    },
+    {
+     "min": 15,
+     "max": 19,
+     "label": "Moderadamente grave",
+     "meaning": "Es un puntaje alto. En este nivel el manual aconseja tratamiento activo: medicamentos, terapia o ambos. Pida pronto una cita con un médico, terapeuta o psiquiatra y lleve este resultado."
+    },
+    {
+     "min": 20,
+     "max": 27,
+     "label": "Grave",
+     "meaning": "Es un puntaje muy alto, y una depresión así de fuerte se puede tratar. Comuníquese con un médico o profesional de salud mental lo antes posible, hoy mismo si puede, y lleve este resultado."
+    }
+   ],
+   "notice": "Elaborado por los doctores Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke y colegas, mediante una subvención educativa otorgada por Pfizer Inc. No se requiere permiso para reproducir, traducir, presentar o distribuir.",
+   "totalLabel": "Puntaje total del PHQ-9"
+  },
+  "gad-7-es": {
+   "key": "gad-7-es",
+   "lang": "es",
+   "name": "GAD-7",
+   "fullName": "GAD-7, escala de ansiedad",
+   "measures": "síntomas de ansiedad",
+   "period": "las últimas 2 semanas",
+   "stem": "Durante las últimas 2 semanas, ¿qué tan seguido ha tenido molestias debido a los siguientes problemas?",
+   "options": [
+    {
+     "label": "Ningún día",
+     "value": 0
+    },
+    {
+     "label": "Varios días",
+     "value": 1
+    },
+    {
+     "label": "Más de la mitad de los días",
+     "value": 2
+    },
+    {
+     "label": "Casi todos los días",
+     "value": 3
+    }
+   ],
+   "items": [
+    {
+     "text": "Se ha sentido nervioso(a), ansioso(a) o con los nervios de punta"
+    },
+    {
+     "text": "No ha sido capaz de parar o controlar su preocupación"
+    },
+    {
+     "text": "Se ha preocupado demasiado por motivos diferentes"
+    },
+    {
+     "text": "Ha tenido dificultad para relajarse"
+    },
+    {
+     "text": "Se ha sentido tan inquieto(a) que no ha podido quedarse quieto(a)"
+    },
+    {
+     "text": "Se ha molestado o irritado fácilmente"
+    },
+    {
+     "text": "Ha tenido miedo de que algo terrible fuera a pasar"
+    }
+   ],
+   "max": 21,
+   "cut": 10,
+   "bands": [
+    {
+     "min": 0,
+     "max": 4,
+     "label": "Mínima",
+     "meaning": "Usted señaló poca o ninguna ansiedad en las últimas 2 semanas. Si la preocupación aun así le estorba, vale la pena hablar con alguien."
+    },
+    {
+     "min": 5,
+     "max": 9,
+     "label": "Leve",
+     "meaning": "Usted señaló algo de ansiedad. El cuestionario cubre 2 semanas, así que repetirlo en 2 semanas muestra si mejora o empeora."
+    },
+    {
+     "min": 10,
+     "max": 14,
+     "label": "Moderada",
+     "meaning": "Desde 10 puntos se recomienda una evaluación más completa. Muestre este resultado a un médico o terapeuta."
+    },
+    {
+     "min": 15,
+     "max": 21,
+     "label": "Grave",
+     "meaning": "Es un puntaje alto. La ansiedad así de fuerte se puede tratar. Pida pronto una cita con un médico o terapeuta y lleve este resultado."
+    }
+   ],
+   "notice": "Elaborado por los doctores Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke y colegas, mediante una subvención educativa otorgada por Pfizer Inc. No se requiere permiso para reproducir, traducir, presentar o distribuir.",
+   "totalLabel": "Puntaje total del GAD-7"
+  },
+  "asrs-es": {
+   "key": "asrs-es",
+   "lang": "es",
+   "name": "ASRS v1.1",
+   "fullName": "Escala de Autodetección del TDAH del Adulto (ASRS-V1.1)",
+   "measures": "señales de TDAH en adultos",
+   "period": "los últimos 6 meses",
+   "intro": "Esta Escala de Autodetección para Adultos-V1.1 (ASRS-V1.1) es para personas mayores de 18 años.",
+   "stem": "Marque la casilla que mejor describe cómo se sintió y comportó en los últimos 6 meses. Llene el cuestionario y déselo a su médico durante su próxima consulta para hablar sobre los resultados.",
+   "options": [
+    {
+     "label": "Nunca",
+     "value": 0
+    },
+    {
+     "label": "Raramente",
+     "value": 1
+    },
+    {
+     "label": "A veces",
+     "value": 2
+    },
+    {
+     "label": "Frecuentemente",
+     "value": 3
+    },
+    {
+     "label": "Muy frecuentemente",
+     "value": 4
+    }
+   ],
+   "items": [
+    {
+     "text": "¿Con qué frecuencia tiene dificultad para acabar con los detalles finales de un proyecto después de haber hecho las partes difíciles?",
+     "shadedFrom": 2
+    },
+    {
+     "text": "¿Con qué frecuencia tiene dificultad para ordenar las cosas cuando está realizando una tarea que requiere organización?",
+     "shadedFrom": 2
+    },
+    {
+     "text": "¿Con qué frecuencia tiene dificultad para recordar sus citas u obligaciones?",
+     "shadedFrom": 2
+    },
+    {
+     "text": "Cuando tiene una actividad que requiere que usted piense mucho ¿con qué frecuencia la evita o la deja para después?",
+     "shadedFrom": 3
+    },
+    {
+     "text": "¿Con qué frecuencia mueve o agita sus manos o sus pies cuando tiene que permanecer sentado(a) por mucho tiempo?",
+     "shadedFrom": 3
+    },
+    {
+     "text": "¿Con qué frecuencia se siente usted demasiado activo(a) y como que tiene que hacer cosas, como si tuviera un motor?",
+     "shadedFrom": 3
+    }
+   ],
+   "max": 6,
+   "cut": 4,
+   "bands": [
+    {
+     "min": 0,
+     "max": 3,
+     "label": "Menos de 4 en la parte sombreada",
+     "meaning": "Menos de 4 de sus respuestas caen en la parte sombreada. Si aun así sospecha que tiene TDAH, hable con un médico, sea cual sea el resultado."
+    },
+    {
+     "min": 4,
+     "max": 6,
+     "label": "4 o más en la parte sombreada",
+     "meaning": "Sus síntomas parecen coincidir con los del TDAH del adulto. Conviene que consulte a un médico acerca de una evaluación, porque solo una evaluación clínica da el diagnóstico."
+    }
+   ],
+   "notice": "ASRS-V1.1 Screener COPYRIGHT © 2003 World Health Organization (WHO). Reprinted with permission of WHO. All rights reserved. Copyright © New York University and Ronald C. Kessler, PhD. All rights reserved. Kessler, R.C., Adler, L., Ames, M., et al. (2005). The World Health Organization Adult ADHD Self-Report Scale (ASRS). Psychological Medicine, 35(2), 245-256.",
+   "totalLabel": "Marcas en la parte sombreada"
+  }
+ }
+}
