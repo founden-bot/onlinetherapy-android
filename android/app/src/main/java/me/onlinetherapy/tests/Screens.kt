@@ -173,7 +173,9 @@ private fun ScoreChart(ins: Instrument, points: List<Pair<Long, Int>>) = Block {
             val t = measurer.measure("$tick", small)
             drawText(t, topLeft = Offset(left - 8.dp.toPx() - t.size.width, y(tick) - t.size.height / 2f))
         }
-        drawLine(colors.outline, Offset(left, y(ins.cut)), Offset(size.width, y(ins.cut)), 1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx())))
+        // As a path: Android 8 draws a plain line without its dashes.
+        val cut = Path().apply { moveTo(left, y(ins.cut)); lineTo(size.width, y(ins.cut)) }
+        drawPath(cut, colors.outline, style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx()))))
         measurer.measure("${ins.cut}", small).let { drawText(it, topLeft = Offset(left - 8.dp.toPx() - it.size.width, y(ins.cut) - it.size.height / 2f)) }
         val first = points.first().first
         val span = (points.last().first - first).coerceAtLeast(1)

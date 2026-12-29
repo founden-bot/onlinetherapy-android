@@ -90,6 +90,18 @@ def start(fresh=True):
         adb("shell", "pm", "clear", APP)
     adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     find("Tests", 40)
+    clock()
+
+
+def clock():
+    """The status bar of a store picture: 9:41, full, nothing waiting."""
+    demo = ["shell", "am", "broadcast", "-a", "com.android.systemui.demo", "-e", "command"]
+    adb("shell", "settings", "put", "global", "sysui_demo_allowed", "1")
+    adb(*demo, "enter")
+    adb(*demo, "clock", "-e", "hhmm", "0941")
+    adb(*demo, "battery", "-e", "level", "100", "-e", "plugged", "false")
+    adb(*demo, "network", "-e", "wifi", "show", "-e", "level", "4", "-e", "fully", "true")
+    adb(*demo, "notifications", "-e", "visible", "false")
 
 
 def intents(tag="ActivityTaskManager:I"):
@@ -399,13 +411,6 @@ def look():
     shot(f"{mark}-about")
 
 
-demo = ["shell", "am", "broadcast", "-a", "com.android.systemui.demo", "-e", "command"]
-adb("shell", "settings", "put", "global", "sysui_demo_allowed", "1")
-adb(*demo, "enter")
-adb(*demo, "clock", "-e", "hhmm", "0941")
-adb(*demo, "battery", "-e", "level", "100", "-e", "plugged", "false")
-adb(*demo, "network", "-e", "wifi", "show", "-e", "level", "4")
-adb(*demo, "notifications", "-e", "visible", "false")
 for part in PARTS:
     began = time.time()
     globals()[part]()
